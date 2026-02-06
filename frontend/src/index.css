@@ -1,0 +1,95 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  min-height: 100vh;
+  align-items: center;
+  /* justify-content: center; */
+  font-size: xxx-large;
+  font-size: 20px;
+}
+
+.App > ul {
+  flex: 0.25;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  list-style-type: none;
+  border-bottom: 1px solid #fff;
+  width: 100%;
+  margin-block: 0;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.Content {
+  flex: 2.75;
+  width: 100%;
+  margin-inline: 0;
+}
+
+.login-wrapper {
+  background-color: white;
+  max-width: 400px;
+  min-height: 200px;
+  /* display: flex;
+  flex-direction: column;
+  align-items: center; */
+  padding: 20px;
+  border: 5px solid lightblue;
+  color: black;
+  margin-inline: auto;
+  margin-top: 20px;
+}
+
+.login-input {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-input > input {
+  background-color: whitesmoke;
+  display: block;
+  /* flex-direction: column; */
+  /* align-items: center; */
+  /* max-width: 100%; */
+  /* margin: 20px; */
+  /* gap: 10px; */
+  width: auto;
+  height: 40px;
+  margin: 10px 0px;
+  padding: 20px;
+  box-sizing: border-box;
+  border: 1px solid lightblue;
+  border-radius: 10px;
+  color: #242424;
+  /* height: 100px; */
+}
+
+.login-input > button {
+  margin: 10px 0;
+  width: 100px;
+  padding: 5px;
+  background-color: lightblue;
+  color: #000;
+  border-radius: 10px;
+}
