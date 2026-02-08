@@ -27,15 +27,15 @@ const Login = () => {
       setUser({
         accessToken: result.token,
       });
-      navigate("/", { replace: true });
+      navigate("/");
     } else {
       console.log(result.err);
     }
   };
 
-  useEffect(() => {
-    console.log(user);
-  }, [user]);
+  // useEffect(() => {
+  //   console.log(user);
+  // }, [user]);
 
   const handleChangeField = (e) => {
     if (e.currentTarget.name === "email") {
