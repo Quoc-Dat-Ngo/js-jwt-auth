@@ -112,10 +112,10 @@ app.post("/refresh_token", (req, res) => {
 
   // Token exists, create new tokens
   const accessToken = createAccessToken(user.id);
-  const refreshToken = createRefreshToken(user.id);
-  user.refreshToken = refreshToken;
+  // const refreshToken = createRefreshToken(user.id);
+  // user.refreshToken = refreshToken;
 
-  sendRefreshToken(res, refreshToken);
+  // sendRefreshToken(res, refreshToken);
   // sendAccessToken(req, res, accessToken);
   res.send({ accessToken });
 });
