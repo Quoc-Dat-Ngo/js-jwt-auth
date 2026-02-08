@@ -4,11 +4,8 @@ import { Navigate } from "react-router";
 
 const ProtectedRoute = ({ children }) => {
   const [user] = useContext(UserContext);
-  return user.accessToken !== undefined ? (
-    children
-  ) : (
-    <Navigate to="/login" replace />
-  );
+  console.log(user);
+  return user.accessToken !== "" ? children : <Navigate to="/login" replace />;
 };
 
 export default ProtectedRoute;

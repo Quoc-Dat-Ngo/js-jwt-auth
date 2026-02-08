@@ -18,7 +18,7 @@ const MainLayout = () => {
     ).json();
     console.log(result.message);
     setUser({});
-    navigate("/", { replace: true });
+    navigate("/");
   };
 
   return (
