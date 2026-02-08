@@ -46,9 +46,9 @@ function App() {
               <Route
                 path="/"
                 element={
-                  <ProtectedRoute>
-                    <Content />
-                  </ProtectedRoute>
+                  // <ProtectedRoute>
+                  <Content />
+                  // </ProtectedRoute>
                 }
               />
             </Route>

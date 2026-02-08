@@ -63,7 +63,7 @@ a {
 .login-input {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  /* align-items: center; */
 }
 
 .login-input > input {
@@ -87,7 +87,7 @@ a {
 
 .login-input > button {
   margin: 10px 0;
-  width: 100px;
+  width: auto;
   padding: 5px;
   background-color: lightblue;
   color: #000;
